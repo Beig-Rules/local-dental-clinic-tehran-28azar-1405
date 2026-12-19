@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کلینیک دندانپزشکی سپید | تهران</title>
+  <meta name="description" content="کلینیک دندانپزشکی حرفه‌ای در تهران. نوبت آنلاین و خدمات کامل.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#F8F8F6;--surface:#FFF;--text:#111;--muted:#5C5C5C;--border:#E5E5E3;--accent:#111}
+    [data-theme="dark"]{--bg:#0D0D0D;--surface:#161616;--text:#F5F5F3;--muted:#A0A0A0;--border:#2A2A2A;--accent:#FFF}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+    .container{max-width:1000px;margin:0 auto;padding:0 24px}
+    header{border-bottom:1px solid var(--border);padding:16px 0;position:sticky;top:0;background:var(--bg);z-index:10}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}
+    .theme-toggle{background:none;border:1px solid var(--border);padding:8px 16px;border-radius:6px;cursor:pointer;color:var(--text);font-family:inherit}
+    .hero{padding:100px 0;text-align:center}.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:16px 32px;text-decoration:none;border-radius:6px;font-weight:500}
+    section{padding:80px 0;border-top:1px solid var(--border)}h2{text-align:center;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}.card{background:var(--surface);border:1px solid var(--border);padding:28px;border-radius:8px}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">کلینیک سپید</div><button class="theme-toggle" onclick="toggleTheme()">تیره / روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>لبخند زیبای<br>شما</h1><p>خدمات دندانپزشکی حرفه‌ای در تهران. نوبت آنلاین، جو آرام و پزشکان باتجربه.</p><a href="#book" class="btn">نوبت آنلاین</a></div></section>
+  <section><div class="container"><h2>خدمات</h2><div class="grid"><div class="card"><h3>جرم و پیشگیری</h3><p>معاینات دوره‌ای و پیشگیری از پوسیدگی.</p></div><div class="card"><h3>ایمپلنت</h3><p>ایمپلنت دیجیتال با جواهری بالا.</p></div><div class="card"><h3>سفیدکردن</h3><p>روش‌کردن حرفه‌ای دندان.</p></div></div></div></section>
+  <section id="book" style="text-align:center"><div class="container"><h2>نوبت بگیرید</h2><p style="color:var(--muted);margin-bottom:24px">آدرس: تهران، ولیعصر — تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p><a href="tel:02112345678" class="btn">تماس برای نوبت</a></div></section>
+  <footer><div class="container">کلینیک سپید © 1405 — تهران</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
